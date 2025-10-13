@@ -1,3 +1,6 @@
+# My First Markdown Header
+## Learning Markdown on GitHub
+### Practicing step 1: Headers
 <header>
 
 <!--
