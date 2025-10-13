@@ -1,3 +1,4 @@
+![Yaktocat](https://octodex.github.com/images/yaktocat.png)
 # My First Markdown Header
 ## Learning Markdown on GitHub
 ### Practicing step 1: Headers
