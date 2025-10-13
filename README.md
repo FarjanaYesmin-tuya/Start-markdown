@@ -1,3 +1,7 @@
+### Things I’m learning in this course
+- How to use Markdown
+- How to create headers and lists
+- How to add images and links
 ![Yaktocat](https://octodex.github.com/images/yaktocat.png)
 # My First Markdown Header
 ## Learning Markdown on GitHub
